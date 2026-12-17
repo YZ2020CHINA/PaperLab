@@ -1,0 +1,1047 @@
+{
+  "specs": [
+    {
+      "id": "studio.paperlab.halftone",
+      "name": "纸感工坊 1 · 网点半调",
+      "version": "1.2.0",
+      "kind": "filter",
+      "author": "纸感工坊",
+      "description": "简体中文印刷纹理滤镜。",
+      "params": {
+        "Amount": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 100,
+          "unit": "none"
+        },
+        "Contrast": {
+          "type": "int",
+          "min": -80,
+          "max": 100,
+          "default": 32,
+          "unit": "none"
+        },
+        "Brightness": {
+          "type": "int",
+          "min": -80,
+          "max": 80,
+          "default": 0,
+          "unit": "none"
+        },
+        "Scale": {
+          "type": "int",
+          "min": 1,
+          "max": 40,
+          "default": 8,
+          "unit": "px"
+        },
+        "Angle": {
+          "type": "int",
+          "min": 0,
+          "max": 180,
+          "default": 45,
+          "unit": "none"
+        },
+        "Shape": {
+          "type": "choice",
+          "options": [
+            "Round",
+            "Diamond",
+            "Line",
+            "Square"
+          ],
+          "default": "Round"
+        },
+        "Palette": {
+          "type": "choice",
+          "options": [
+            "Default",
+            "Original",
+            "Black",
+            "Blue",
+            "Red",
+            "Green",
+            "Violet",
+            "Custom"
+          ],
+          "default": "Default"
+        },
+        "InkR": {
+          "type": "int",
+          "min": 0,
+          "max": 255,
+          "default": 29,
+          "unit": "none"
+        },
+        "InkG": {
+          "type": "int",
+          "min": 0,
+          "max": 255,
+          "default": 42,
+          "unit": "none"
+        },
+        "InkB": {
+          "type": "int",
+          "min": 0,
+          "max": 255,
+          "default": 93,
+          "unit": "none"
+        },
+        "Paper": {
+          "type": "choice",
+          "options": [
+            "Warm",
+            "White",
+            "Kraft",
+            "Rose",
+            "Mint",
+            "Original"
+          ],
+          "default": "Warm"
+        },
+        "Density": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 95,
+          "unit": "none"
+        },
+        "Grain": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 12,
+          "unit": "none"
+        },
+        "Offset": {
+          "type": "int",
+          "min": 0,
+          "max": 16,
+          "default": 0,
+          "unit": "px"
+        },
+        "Distress": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 4,
+          "unit": "none"
+        },
+        "Seed": {
+          "type": "int",
+          "min": 0,
+          "max": 9999,
+          "default": 17,
+          "unit": "none"
+        }
+      },
+      "overlap": 16,
+      "area": "canvas"
+    },
+    {
+      "id": "studio.paperlab.risograph",
+      "name": "纸感工坊 2 · 孔版印刷",
+      "version": "1.2.0",
+      "kind": "filter",
+      "author": "纸感工坊",
+      "description": "简体中文印刷纹理滤镜。",
+      "params": {
+        "Amount": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 100,
+          "unit": "none"
+        },
+        "Contrast": {
+          "type": "int",
+          "min": -80,
+          "max": 100,
+          "default": 25,
+          "unit": "none"
+        },
+        "Brightness": {
+          "type": "int",
+          "min": -80,
+          "max": 80,
+          "default": 0,
+          "unit": "none"
+        },
+        "Scale": {
+          "type": "int",
+          "min": 1,
+          "max": 40,
+          "default": 5,
+          "unit": "px"
+        },
+        "Angle": {
+          "type": "int",
+          "min": 0,
+          "max": 180,
+          "default": 45,
+          "unit": "none"
+        },
+        "Shape": {
+          "type": "choice",
+          "options": [
+            "Round",
+            "Diamond",
+            "Line",
+            "Square"
+          ],
+          "default": "Round"
+        },
+        "Palette": {
+          "type": "choice",
+          "options": [
+            "Default",
+            "Original",
+            "Black",
+            "Blue",
+            "Red",
+            "Green",
+            "Violet",
+            "Custom"
+          ],
+          "default": "Default"
+        },
+        "InkR": {
+          "type": "int",
+          "min": 0,
+          "max": 255,
+          "default": 29,
+          "unit": "none"
+        },
+        "InkG": {
+          "type": "int",
+          "min": 0,
+          "max": 255,
+          "default": 42,
+          "unit": "none"
+        },
+        "InkB": {
+          "type": "int",
+          "min": 0,
+          "max": 255,
+          "default": 93,
+          "unit": "none"
+        },
+        "Paper": {
+          "type": "choice",
+          "options": [
+            "Warm",
+            "White",
+            "Kraft",
+            "Rose",
+            "Mint",
+            "Original"
+          ],
+          "default": "Warm"
+        },
+        "Density": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 95,
+          "unit": "none"
+        },
+        "Grain": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 32,
+          "unit": "none"
+        },
+        "Offset": {
+          "type": "int",
+          "min": 0,
+          "max": 16,
+          "default": 4,
+          "unit": "px"
+        },
+        "Distress": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 14,
+          "unit": "none"
+        },
+        "Seed": {
+          "type": "int",
+          "min": 0,
+          "max": 9999,
+          "default": 17,
+          "unit": "none"
+        }
+      },
+      "overlap": 16,
+      "area": "canvas"
+    },
+    {
+      "id": "studio.paperlab.newsprint",
+      "name": "纸感工坊 3 · 报纸印刷",
+      "version": "1.2.0",
+      "kind": "filter",
+      "author": "纸感工坊",
+      "description": "简体中文印刷纹理滤镜。",
+      "params": {
+        "Amount": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 100,
+          "unit": "none"
+        },
+        "Contrast": {
+          "type": "int",
+          "min": -80,
+          "max": 100,
+          "default": 20,
+          "unit": "none"
+        },
+        "Brightness": {
+          "type": "int",
+          "min": -80,
+          "max": 80,
+          "default": 0,
+          "unit": "none"
+        },
+        "Scale": {
+          "type": "int",
+          "min": 1,
+          "max": 40,
+          "default": 6,
+          "unit": "px"
+        },
+        "Angle": {
+          "type": "int",
+          "min": 0,
+          "max": 180,
+          "default": 45,
+          "unit": "none"
+        },
+        "Shape": {
+          "type": "choice",
+          "options": [
+            "Round",
+            "Diamond",
+            "Line",
+            "Square"
+          ],
+          "default": "Round"
+        },
+        "Palette": {
+          "type": "choice",
+          "options": [
+            "Default",
+            "Original",
+            "Black",
+            "Blue",
+            "Red",
+            "Green",
+            "Violet",
+            "Custom"
+          ],
+          "default": "Default"
+        },
+        "InkR": {
+          "type": "int",
+          "min": 0,
+          "max": 255,
+          "default": 29,
+          "unit": "none"
+        },
+        "InkG": {
+          "type": "int",
+          "min": 0,
+          "max": 255,
+          "default": 42,
+          "unit": "none"
+        },
+        "InkB": {
+          "type": "int",
+          "min": 0,
+          "max": 255,
+          "default": 93,
+          "unit": "none"
+        },
+        "Paper": {
+          "type": "choice",
+          "options": [
+            "Warm",
+            "White",
+            "Kraft",
+            "Rose",
+            "Mint",
+            "Original"
+          ],
+          "default": "Warm"
+        },
+        "Density": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 95,
+          "unit": "none"
+        },
+        "Grain": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 24,
+          "unit": "none"
+        },
+        "Offset": {
+          "type": "int",
+          "min": 0,
+          "max": 16,
+          "default": 2,
+          "unit": "px"
+        },
+        "Distress": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 8,
+          "unit": "none"
+        },
+        "Seed": {
+          "type": "int",
+          "min": 0,
+          "max": 9999,
+          "default": 17,
+          "unit": "none"
+        }
+      },
+      "overlap": 16,
+      "area": "canvas"
+    },
+    {
+      "id": "studio.paperlab.photocopy",
+      "name": "纸感工坊 4 · 影印复印",
+      "version": "1.2.0",
+      "kind": "filter",
+      "author": "纸感工坊",
+      "description": "简体中文印刷纹理滤镜。",
+      "params": {
+        "Amount": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 100,
+          "unit": "none"
+        },
+        "Contrast": {
+          "type": "int",
+          "min": -80,
+          "max": 100,
+          "default": 75,
+          "unit": "none"
+        },
+        "Brightness": {
+          "type": "int",
+          "min": -80,
+          "max": 80,
+          "default": 0,
+          "unit": "none"
+        },
+        "Scale": {
+          "type": "int",
+          "min": 1,
+          "max": 40,
+          "default": 3,
+          "unit": "px"
+        },
+        "Angle": {
+          "type": "int",
+          "min": 0,
+          "max": 180,
+          "default": 45,
+          "unit": "none"
+        },
+        "Shape": {
+          "type": "choice",
+          "options": [
+            "Round",
+            "Diamond",
+            "Line",
+            "Square"
+          ],
+          "default": "Round"
+        },
+        "Palette": {
+          "type": "choice",
+          "options": [
+            "Default",
+            "Original",
+            "Black",
+            "Blue",
+            "Red",
+            "Green",
+            "Violet",
+            "Custom"
+          ],
+          "default": "Default"
+        },
+        "InkR": {
+          "type": "int",
+          "min": 0,
+          "max": 255,
+          "default": 29,
+          "unit": "none"
+        },
+        "InkG": {
+          "type": "int",
+          "min": 0,
+          "max": 255,
+          "default": 42,
+          "unit": "none"
+        },
+        "InkB": {
+          "type": "int",
+          "min": 0,
+          "max": 255,
+          "default": 93,
+          "unit": "none"
+        },
+        "Paper": {
+          "type": "choice",
+          "options": [
+            "Warm",
+            "White",
+            "Kraft",
+            "Rose",
+            "Mint",
+            "Original"
+          ],
+          "default": "Warm"
+        },
+        "Density": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 95,
+          "unit": "none"
+        },
+        "Grain": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 38,
+          "unit": "none"
+        },
+        "Offset": {
+          "type": "int",
+          "min": 0,
+          "max": 16,
+          "default": 0,
+          "unit": "px"
+        },
+        "Distress": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 24,
+          "unit": "none"
+        },
+        "Seed": {
+          "type": "int",
+          "min": 0,
+          "max": 9999,
+          "default": 17,
+          "unit": "none"
+        }
+      },
+      "overlap": 16,
+      "area": "canvas"
+    },
+    {
+      "id": "studio.paperlab.ink",
+      "name": "纸感工坊 5 · 喷墨印刷",
+      "version": "1.2.0",
+      "kind": "filter",
+      "author": "纸感工坊",
+      "description": "简体中文印刷纹理滤镜。",
+      "params": {
+        "Amount": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 100,
+          "unit": "none"
+        },
+        "Contrast": {
+          "type": "int",
+          "min": -80,
+          "max": 100,
+          "default": 40,
+          "unit": "none"
+        },
+        "Brightness": {
+          "type": "int",
+          "min": -80,
+          "max": 80,
+          "default": 0,
+          "unit": "none"
+        },
+        "Scale": {
+          "type": "int",
+          "min": 1,
+          "max": 40,
+          "default": 4,
+          "unit": "px"
+        },
+        "Angle": {
+          "type": "int",
+          "min": 0,
+          "max": 180,
+          "default": 45,
+          "unit": "none"
+        },
+        "Shape": {
+          "type": "choice",
+          "options": [
+            "Round",
+            "Diamond",
+            "Line",
+            "Square"
+          ],
+          "default": "Round"
+        },
+        "Palette": {
+          "type": "choice",
+          "options": [
+            "Default",
+            "Original",
+            "Black",
+            "Blue",
+            "Red",
+            "Green",
+            "Violet",
+            "Custom"
+          ],
+          "default": "Default"
+        },
+        "InkR": {
+          "type": "int",
+          "min": 0,
+          "max": 255,
+          "default": 29,
+          "unit": "none"
+        },
+        "InkG": {
+          "type": "int",
+          "min": 0,
+          "max": 255,
+          "default": 42,
+          "unit": "none"
+        },
+        "InkB": {
+          "type": "int",
+          "min": 0,
+          "max": 255,
+          "default": 93,
+          "unit": "none"
+        },
+        "Paper": {
+          "type": "choice",
+          "options": [
+            "Warm",
+            "White",
+            "Kraft",
+            "Rose",
+            "Mint",
+            "Original"
+          ],
+          "default": "Warm"
+        },
+        "Density": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 95,
+          "unit": "none"
+        },
+        "Grain": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 20,
+          "unit": "none"
+        },
+        "Offset": {
+          "type": "int",
+          "min": 0,
+          "max": 16,
+          "default": 0,
+          "unit": "px"
+        },
+        "Distress": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 10,
+          "unit": "none"
+        },
+        "Seed": {
+          "type": "int",
+          "min": 0,
+          "max": 9999,
+          "default": 17,
+          "unit": "none"
+        }
+      },
+      "overlap": 16,
+      "area": "canvas"
+    },
+    {
+      "id": "studio.paperlab.torn",
+      "name": "纸感工坊 6 · 撕纸效果",
+      "version": "1.2.0",
+      "kind": "filter",
+      "author": "纸感工坊",
+      "description": "简体中文印刷纹理滤镜。",
+      "params": {
+        "Amount": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 100,
+          "unit": "none"
+        },
+        "Edge": {
+          "type": "choice",
+          "options": [
+            "Bottom",
+            "Top",
+            "Left",
+            "Right",
+            "Frame",
+            "Split"
+          ],
+          "default": "Bottom"
+        },
+        "Position": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 73,
+          "unit": "none"
+        },
+        "Tilt": {
+          "type": "int",
+          "min": -80,
+          "max": 80,
+          "default": -8,
+          "unit": "none"
+        },
+        "Bend": {
+          "type": "int",
+          "min": -50,
+          "max": 50,
+          "default": 0,
+          "unit": "none"
+        },
+        "Roughness": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 48,
+          "unit": "none"
+        },
+        "Scale": {
+          "type": "int",
+          "min": 4,
+          "max": 512,
+          "default": 72,
+          "unit": "px"
+        },
+        "Rim": {
+          "type": "int",
+          "min": 0,
+          "max": 160,
+          "default": 12,
+          "unit": "px"
+        },
+        "Fibers": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 60,
+          "unit": "none"
+        },
+        "Shadow": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 45,
+          "unit": "none"
+        },
+        "Backing": {
+          "type": "choice",
+          "options": [
+            "Transparent",
+            "Charcoal",
+            "Cream",
+            "Red",
+            "Blue",
+            "Original"
+          ],
+          "default": "Transparent"
+        },
+        "Core": {
+          "type": "choice",
+          "options": [
+            "Ivory",
+            "White",
+            "Kraft",
+            "Black"
+          ],
+          "default": "Ivory"
+        },
+        "Seed": {
+          "type": "int",
+          "min": 0,
+          "max": 9999,
+          "default": 17,
+          "unit": "none"
+        }
+      },
+      "overlap": 0,
+      "area": "canvas"
+    },
+    {
+      "id": "studio.paperlab.wear",
+      "name": "纸感工坊 7 · 纸张做旧",
+      "version": "1.2.0",
+      "kind": "filter",
+      "author": "纸感工坊",
+      "description": "简体中文印刷纹理滤镜。",
+      "params": {
+        "Amount": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 100,
+          "unit": "none"
+        },
+        "Grain": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 28,
+          "unit": "none"
+        },
+        "Dust": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 36,
+          "unit": "none"
+        },
+        "Scratches": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 30,
+          "unit": "none"
+        },
+        "Fold": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 40,
+          "unit": "none"
+        },
+        "Vignette": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 25,
+          "unit": "none"
+        },
+        "Fade": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 12,
+          "unit": "none"
+        },
+        "Scale": {
+          "type": "int",
+          "min": 1,
+          "max": 24,
+          "default": 3,
+          "unit": "px"
+        },
+        "Seed": {
+          "type": "int",
+          "min": 0,
+          "max": 9999,
+          "default": 17,
+          "unit": "none"
+        }
+      },
+      "overlap": 0,
+      "area": "canvas"
+    },
+    {
+      "id": "studio.paperlab.bleed",
+      "name": "纸感工坊 8 · 油墨晕染",
+      "version": "1.2.0",
+      "kind": "filter",
+      "author": "纸感工坊",
+      "description": "简体中文印刷纹理滤镜。",
+      "params": {
+        "Amount": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 100,
+          "unit": "none"
+        },
+        "Scale": {
+          "type": "int",
+          "min": 1,
+          "max": 24,
+          "default": 5,
+          "unit": "px"
+        },
+        "Spread": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 48,
+          "unit": "none"
+        },
+        "Softness": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 60,
+          "unit": "none"
+        },
+        "Fibers": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 55,
+          "unit": "none"
+        },
+        "Threshold": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 62,
+          "unit": "none"
+        },
+        "Grain": {
+          "type": "int",
+          "min": 0,
+          "max": 100,
+          "default": 18,
+          "unit": "none"
+        },
+        "Direction": {
+          "type": "choice",
+          "options": [
+            "Natural",
+            "Horizontal",
+            "Vertical"
+          ],
+          "default": "Natural"
+        },
+        "Alpha": {
+          "type": "choice",
+          "options": [
+            "Preserve",
+            "Expand"
+          ],
+          "default": "Preserve"
+        },
+        "Seed": {
+          "type": "int",
+          "min": 0,
+          "max": 9999,
+          "default": 17,
+          "unit": "none"
+        }
+      },
+      "overlap": 24,
+      "area": "canvas"
+    }
+  ],
+  "labels": {
+    "Amount": "强度",
+    "Contrast": "对比度",
+    "Brightness": "亮度",
+    "Scale": "尺寸",
+    "Angle": "角度",
+    "Shape": "网点形状",
+    "Palette": "墨色方案",
+    "InkR": "油墨红色",
+    "InkG": "油墨绿色",
+    "InkB": "油墨蓝色",
+    "Paper": "纸张颜色",
+    "Density": "油墨浓度",
+    "Grain": "颗粒",
+    "Offset": "错版",
+    "Distress": "墨迹磨损",
+    "Seed": "随机种子",
+    "Edge": "纸边",
+    "Position": "位置",
+    "Tilt": "倾斜",
+    "Bend": "弯曲",
+    "Roughness": "撕口粗糙度",
+    "Rim": "纸芯宽度",
+    "Fibers": "纸纤维",
+    "Shadow": "阴影",
+    "Backing": "背面颜色",
+    "Core": "纸芯颜色",
+    "Dust": "灰尘",
+    "Scratches": "划痕",
+    "Fold": "折痕",
+    "Vignette": "暗角",
+    "Fade": "褪色",
+    "Spread": "扩散量",
+    "Softness": "边缘柔和度",
+    "Threshold": "吸墨阈值",
+    "Direction": "扩散方向",
+    "Alpha": "透明边界"
+  },
+  "options": {
+    "Round": "圆点",
+    "Diamond": "菱形",
+    "Line": "线条",
+    "Square": "方点",
+    "Default": "默认",
+    "Original": "原色",
+    "Black": "黑色",
+    "Blue": "蓝色",
+    "Red": "红色",
+    "Green": "绿色",
+    "Violet": "紫色",
+    "Custom": "自定义",
+    "Warm": "暖白",
+    "White": "白色",
+    "Kraft": "牛皮纸",
+    "Rose": "粉色",
+    "Mint": "薄荷色",
+    "Bottom": "下方",
+    "Top": "上方",
+    "Left": "左侧",
+    "Right": "右侧",
+    "Frame": "四周",
+    "Split": "分割",
+    "Transparent": "透明",
+    "Charcoal": "炭灰",
+    "Cream": "奶油色",
+    "Ivory": "象牙白",
+    "Natural": "自然",
+    "Horizontal": "水平方向",
+    "Vertical": "垂直方向",
+    "Preserve": "保留",
+    "Expand": "向外扩展"
+  }
+}

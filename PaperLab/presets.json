@@ -1,0 +1,14 @@
+{
+  "双色海报": [1, {}, null, null, null],
+  "独立杂志": [1, {"Palette":"Violet","Offset":6}, {"Edge":"Bottom","Position":83,"Backing":"Charcoal"}, {"Fade":5}, null],
+  "波普漫画": [0, {"Scale":11,"Palette":"Blue","Paper":"Rose"}, null, null, null],
+  "旧报剪贴": [2, {}, {"Edge":"Frame","Position":62,"Scale":40,"Rim":6}, {"Grain":12}, null],
+  "地下传单": [3, {"Contrast":90}, {"Edge":"Split","Backing":"Red","Rim":8}, {"Dust":80}, null],
+  "彩色喷墨": [4, {"Scale":3,"Offset":2}, null, null, null],
+  "撕纸照片": [0, {"Amount":0}, {"Edge":"Bottom"}, null, null],
+  "胶片旧照": [0, {"Amount":0}, null, {"Fade":22,"Vignette":58}, null],
+  "油墨晕染": [0, {"Amount":0}, null, null, {}],
+  "湿墨复印": [3, {"Grain":14,"Distress":8}, null, null, {"Scale":6,"Spread":68}],
+  "渗色孔版": [1, {"Scale":9,"Grain":12}, null, null, {"Scale":4,"Spread":40,"Direction":"Horizontal"}],
+  "湿墨旧报": [2, {"Scale":7,"Grain":14}, {"Edge":"Frame","Position":65,"Scale":40,"Rim":6,"Backing":"Charcoal"}, {"Grain":12,"Fade":8}, {"Amount":52,"Scale":4,"Spread":36,"Softness":46}]
+}
